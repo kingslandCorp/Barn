@@ -142,6 +142,33 @@ const sections: Section[] = [
     ),
   },
   {
+    heading: 'CCTV',
+    body: (
+      <>
+        <p>
+          We operate CCTV at Kingsland Barn and are the data controller for the images it records.
+          Cameras cover the Barn car park areas, the front drive, and the pool and hot tub area,
+          including during guest stays.
+        </p>
+        <p className="mt-3">
+          We use CCTV only for the security of guests, visitors and property. Our legal basis is
+          our legitimate interest in keeping them safe and secure.
+        </p>
+        <p className="mt-3">
+          Images are recorded to a hard drive and accessed only if an incident occurs, or to
+          respond to a legal request such as a request for your own footage. They are overwritten
+          within 7 days. Footage relating to an incident may be saved for longer, only as long as
+          needed to deal with it, and may be shared with the police or our insurers.
+        </p>
+        <p className="mt-3">
+          You can ask for a copy of footage of you, object to its use or ask us to erase it (see
+          &ldquo;Your rights&rdquo; below). Please contact us quickly, before the footage is
+          overwritten.
+        </p>
+      </>
+    ),
+  },
+  {
     heading: 'Cookies and analytics',
     body: (
       <>
@@ -215,6 +242,10 @@ const sections: Section[] = [
             purposes (normally up to 6 years, per HMRC record-keeping requirements).
           </li>
           <li>WhatsApp messages: until you or we delete the conversation.</li>
+          <li>
+            CCTV images: overwritten within 7 days, unless saved because of an incident or a
+            request for footage.
+          </li>
         </ul>
         <p className="mt-3">You can ask us to delete data sooner where we&rsquo;re not legally required to keep it.</p>
       </>
@@ -280,7 +311,7 @@ export default function PrivacyPage() {
             How we handle your data
           </h1>
           <p className="mt-5 text-base leading-relaxed text-ink/70 sm:text-lg">
-            Last updated: September 2026. A plain-language explanation of the data we collect when
+            Last updated: December 2026. A plain-language explanation of the data we collect when
             you use this site or book a stay with us, in line with UK GDPR.
           </p>
         </Reveal>

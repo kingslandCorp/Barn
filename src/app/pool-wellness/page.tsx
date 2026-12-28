@@ -37,8 +37,7 @@ export default function PoolWellnessPage() {
             <p className="mt-4 max-w-xl text-base leading-relaxed text-ink/65">
               Warm water waiting for you, whatever the Welsh weather decides to do. It's a proper
               14' x 28' pool — plenty of room for real laps, not just a paddle — ringed by fields
-              with nothing but birdsong for company. Heated and ready whenever you are, morning
-              swim or last thing before bed.
+              with nothing but birdsong for company. Heated and ready for a morning swim.
             </p>
             <p className="mt-3 max-w-xl text-sm text-ink/50">
               Pool closed Oct &ndash; March &mdash; it&rsquo;s icy!

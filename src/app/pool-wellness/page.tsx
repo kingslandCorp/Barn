@@ -43,6 +43,20 @@ export default function PoolWellnessPage() {
             <p className="mt-3 max-w-xl text-sm text-ink/50">
               Pool closed Oct &ndash; March &mdash; it&rsquo;s icy!
             </p>
+            <p className="mt-3 max-w-xl text-sm text-ink/60">
+              CCTV covers the pool and hot tub area for security and in case of accidents or
+              injuries. Its wider view includes sheds that are part of our home. It isn&rsquo;t
+              watched live, so please don&rsquo;t rely on it for safety. We understand this is a
+              sensitive area &mdash; please{' '}
+              <a href={`mailto:${siteConfig.email}`} className="underline">
+                discuss any concerns with us
+              </a>
+              , ideally before booking. See our{' '}
+              <a href="/privacy" className="underline">
+                Privacy Policy
+              </a>
+              .
+            </p>
           </Reveal>
           <Reveal delay={0.1} className="md:order-1">
             <Photo

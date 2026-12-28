@@ -148,11 +148,14 @@ const sections: Section[] = [
         <p>
           We operate CCTV at Kingsland Barn and are the data controller for the images it records.
           Cameras cover the Barn car park areas, the front drive, and the pool and hot tub area,
-          including during guest stays.
+          including during guest stays. The pool area view is wider and also takes in sheds that are
+          part of our residential property.
         </p>
         <p className="mt-3">
-          We use CCTV only for the security of guests, visitors and property. Our legal basis is
-          our legitimate interest in keeping them safe and secure.
+          We use CCTV only for the security of guests, visitors and property, and to establish what
+          happened if there is an accident or injury in or around the pool. Our legal basis is our
+          legitimate interest in keeping people and property safe and secure. The cameras are not
+          watched live and are no substitute for supervising swimmers.
         </p>
         <p className="mt-3">
           Images are recorded to a hard drive and accessed only if an incident occurs, or to

@@ -56,8 +56,8 @@ export default function BookingEnquiry() {
         Opens your email app with these dates filled in, addressed to booking@kingslandbarn.co.uk.
       </p>
       <p className="mt-3 text-xs text-ink/60">
-        CCTV: for security, cameras record the Barn car park areas, front drive, and pool and hot
-        tub area, including during guest stays. See our{' '}
+        CCTV: for security, and in case of pool accidents, cameras record the Barn car park areas,
+        front drive, and pool and hot tub area, including during guest stays. See our{' '}
         <a href="/privacy" className="underline">
           Privacy Policy
         </a>

@@ -569,7 +569,7 @@ const sections: Section[] = [
     ),
   },
   {
-    heading: '23. Access to the property',
+    heading: '23. Access to the property and CCTV',
     body: (
       <>
         <p>
@@ -586,6 +586,26 @@ const sections: Section[] = [
         <p className="mt-3">
           Except in an emergency or where immediate access is reasonably necessary, we will try to
           contact the Lead Guest before entering.
+        </p>
+        <h3 className="mt-4 font-display text-lg text-ink">CCTV</h3>
+        <p className="mt-2">
+          CCTV records the Barn car park areas, front drive, and pool and hot tub area, including
+          during guest stays. The pool area view also takes in sheds that are part of our
+          residential property. It is not watched live and is no substitute for supervision.
+        </p>
+        <p className="mt-3">
+          Footage is accessed only if an incident occurs, such as an accident, injury, damage or a
+          serious breach of these terms or our house rules, or to respond to a legal request. It
+          may then be used to deal with the matter and shared with the police or our insurers.
+          Please do not move, cover or interfere with the cameras. See our{' '}
+          <a href="/privacy" className="text-coast underline">
+            Privacy Policy
+          </a>
+          , and contact us before booking if you have any concerns.
+        </p>
+        <p className="mt-3">
+          The Lead Guest should make sure everyone in the party, and any visitors, know about the
+          CCTV.
         </p>
       </>
     ),
@@ -675,12 +695,12 @@ const sections: Section[] = [
       <>
         <p>
           Where a booking is made through Airbnb or another booking platform, that platform&rsquo;s
-          terms, payment arrangements and applicable cancellation policy will apply where they
-          conflict with these direct booking terms.
+          terms, payment arrangements and applicable cancellation policy apply to your booking, and
+          take priority over anything on this page which conflicts with them.
         </p>
         <p className="mt-3">
-          Our property-specific house and safety rules continue to apply during the stay where
-          they have been made available as part of the booking.
+          Our property-specific house and safety rules, including those about CCTV, also apply
+          during the stay where they were disclosed to you before you booked.
         </p>
       </>
     ),
@@ -851,7 +871,7 @@ export default function TermsPage() {
             Booking Terms &amp; Conditions
           </h1>
           <p className="mt-5 text-base leading-relaxed text-ink/70 sm:text-lg">
-            Last updated: September 2026. These Terms &amp; Conditions apply to bookings made
+            Last updated: December 2026. These Terms &amp; Conditions apply to bookings made
             directly with Kingsland Barn, including bookings made through{' '}
             <a href="https://www.kingslandbarn.co.uk" className="text-coast underline">
               www.kingslandbarn.co.uk

@@ -44,8 +44,8 @@ export default function PoolWellnessPage() {
               Pool closed Oct &ndash; March &mdash; it&rsquo;s icy!
             </p>
             <p className="mt-3 max-w-xl text-sm text-ink/60">
-              CCTV covers the pool and hot tub area for security and in case of accidents or
-              injuries. Its wider view includes sheds that are part of our home. It isn&rsquo;t
+              CCTV covers the pool and hot tub area for security, in case of accidents or
+              injuries, and to look into damage or serious rule breaches. Its wider view includes sheds that are part of our home. It isn&rsquo;t
               watched live, so please don&rsquo;t rely on it for safety. We understand this is a
               sensitive area &mdash; please{' '}
               <a href={`mailto:${siteConfig.email}`} className="underline">

@@ -873,6 +873,12 @@ export const cardiffEvents: CardiffEvent[] = [
 
 export const houseRules: { icon: string; title: string; description: string }[] = [
   {
+    icon: 'Cctv',
+    title: 'CCTV in use',
+    description:
+      'Cameras record the car park, front drive, and pool and hot tub area. They are not watched live; footage is only viewed if there is an incident. Please don’t move or cover them, and let your party and visitors know.',
+  },
+  {
     icon: 'Wifi',
     title: 'Wi-Fi',
     description: 'Network: Kingslandbarn — Password: K!ngl@nd26',
@@ -946,6 +952,12 @@ export const houseRules: { icon: string; title: string; description: string }[] 
 ];
 
 export const poolRules: { icon: string; title: string; description: string }[] = [
+  {
+    icon: 'Cctv',
+    title: 'CCTV in use',
+    description:
+      'Cameras record the car park, front drive, and pool and hot tub area. They are not watched live; footage is only viewed if there is an incident. Please don’t move or cover them, and let your party and visitors know.',
+  },
   {
     icon: 'Clock',
     title: 'Opening hours: 10am – 5pm',

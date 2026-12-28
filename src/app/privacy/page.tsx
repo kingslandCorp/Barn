@@ -153,7 +153,8 @@ const sections: Section[] = [
         </p>
         <p className="mt-3">
           We use CCTV only for the security of guests, visitors and property, and to establish what
-          happened if there is an accident or injury in or around the pool. Our legal basis is our
+          happened if there is an accident or injury in or around the pool, or damage or a serious
+          breach of our booking terms or house rules. Our legal basis is our
           legitimate interest in keeping people and property safe and secure. The cameras are not
           watched live and are no substitute for supervising swimmers.
         </p>
@@ -197,7 +198,7 @@ const sections: Section[] = [
     heading: 'Who we share data with',
     body: (
       <>
-        <p>We don&rsquo;t sell your data. We share it only where needed to run the site and your stay:</p>
+        <p>We don&rsquo;t sell your data. We share it only where needed to run the site and your stay, to deal with incidents, or to meet legal obligations:</p>
         <ul className="mt-2 list-disc space-y-1 pl-5">
           <li>
             <strong>Cloudflare</strong> &mdash; our website host, which stores guest sign-in and
@@ -214,6 +215,10 @@ const sections: Section[] = [
           </li>
           <li>
             <strong>WhatsApp (Meta)</strong> &mdash; if you message us via a WhatsApp link.
+          </li>
+          <li>
+            <strong>Police and our insurers</strong> &mdash; CCTV footage relating to an incident,
+            where needed to deal with it, or where the law requires us to provide it.
           </li>
           <li>
             <strong>Airbnb</strong> &mdash; only if you book through Airbnb, in which case Airbnb
@@ -287,7 +292,8 @@ const sections: Section[] = [
         <a href="https://ico.org.uk" className="text-coast underline">
           Information Commissioner&rsquo;s Office (ICO)
         </a>{' '}
-        at ico.org.uk or on 0303 123 1113.
+        at ico.org.uk or on 0303 123 1113. We will acknowledge a data protection complaint within
+        30 days, look into it without undue delay and tell you the outcome.
       </>
     ),
   },

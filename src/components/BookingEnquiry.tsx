@@ -60,6 +60,10 @@ export default function BookingEnquiry() {
         front drive, and pool and hot tub area, including during guest stays. See our{' '}
         <a href="/privacy" className="underline">
           Privacy Policy
+        </a>{' '}
+        and{' '}
+        <a href="/terms" className="underline">
+          Booking Terms
         </a>
         .
       </p>

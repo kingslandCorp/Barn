@@ -100,6 +100,10 @@ export default function GuestGate({ children }: { children: ReactNode }) {
                 </a>
                 .
               </p>
+              <p className="px-1 text-xs text-ink/60">
+                CCTV records the car park areas, front drive, and pool and hot tub area, including
+                during guest stays.
+              </p>
               <button
                 type="submit"
                 className="w-full rounded-full bg-coast px-6 py-3.5 text-sm font-medium text-cream transition-colors hover:bg-coast-dark"
